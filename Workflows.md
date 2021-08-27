@@ -1,4 +1,4 @@
-# Workflow
+# Workflows
 * Pick an issue and assign yourself to it
 * Create a branch
 * After finishing your work, create a Pull Request
